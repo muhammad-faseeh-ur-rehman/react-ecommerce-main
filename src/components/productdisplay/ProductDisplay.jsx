@@ -2,14 +2,11 @@ import React, { useContext } from 'react'
 import star from '../../assets/star_icon.png'
 import star_dull_icon from '../../assets/star_dull_icon.png'
 import { ShopContext } from '../../context/ShopContext';
-
 const ProductDisplay = (props) => {
     const { product} = props;
     const { addToCart } = useContext(ShopContext);
-
   return (
     <div className="flex flex-col md:flex-row gap-10 md:gap-16 w-full">
-      {/* Left: Images */}
       <div className="flex-1 flex flex-col md:flex-row gap-6">
         <div className="flex md:flex-col gap-3 md:gap-4 items-center md:items-start">
           {[1,2,3,4].map((_,i) => (
