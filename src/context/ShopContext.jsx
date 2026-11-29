@@ -28,7 +28,6 @@ export const ShopProvider = ({ children }) => {
         [itemId]: prevCart[itemId] > 0 ? prevCart[itemId] - 1 : 0,
         }));
     };
-
     const getTotalCartAmount = () => {
         let totalAmount = 0;
         for (const itemId in cart) {
@@ -39,7 +38,6 @@ export const ShopProvider = ({ children }) => {
         }
         return totalAmount;
     };
-
     const getTotalCartItems = () => {
         let totalItems = 0;
         for (const itemId in cart) {
@@ -49,7 +47,6 @@ export const ShopProvider = ({ children }) => {
         }
         return totalItems;
     };
-
   return (
     <ShopContext.Provider value={{...contextValue, addToCart, removeFromCart, getTotalCartAmount, getTotalCartItems }}>{children}</ShopContext.Provider>
   );
