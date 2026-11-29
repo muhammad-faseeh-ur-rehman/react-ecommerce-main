@@ -7,7 +7,6 @@ const CartItem = () => {
   return (
     <section className="w-full min-h-screen bg-gradient-to-b from-blue-50 to-pink-50 py-10 px-4 md:px-20">
       <div className="max-w-6xl mx-auto bg-white rounded-2xl shadow-lg p-6 md:p-10 flex flex-col md:flex-row gap-10">
-        {/* Cart Items Table */}
         <div className="flex-1">
           <div className="grid grid-cols-6 gap-4 text-blue-700 font-bold text-lg mb-4">
             <p>Product</p>
