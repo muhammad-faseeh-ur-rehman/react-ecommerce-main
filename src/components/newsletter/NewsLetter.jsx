@@ -1,5 +1,4 @@
 import React from 'react'
-
 const NewsLetter = () => {
   return (
     <section className="w-full py-12 px-4 md:px-0 flex flex-col items-center justify-center bg-gradient-to-r from-blue-50 via-white to-pink-50 rounded-3xl shadow-lg my-10">
