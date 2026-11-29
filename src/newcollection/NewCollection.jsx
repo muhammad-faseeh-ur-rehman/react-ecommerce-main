@@ -1,7 +1,6 @@
 import React from 'react'
 import new_collections from '../assets/newcollections'
 import Item from '../components/item/Item'
-
 const NewCollection = () => {
   return (
     <section className="w-full py-12 px-4 md:px-20 bg-gradient-to-b from-blue-50 to-pink-50">
