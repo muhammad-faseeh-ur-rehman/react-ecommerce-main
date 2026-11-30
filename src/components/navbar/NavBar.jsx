@@ -4,7 +4,6 @@ import logo from "../../assets/logo.jpg";
 import cart from "../../assets/cart.jpg";
 import { useContext } from "react";
 import { ShopContext } from "../../context/ShopContext";
-
 const NavBar = () => {
     const { getTotalCartItems } = useContext(ShopContext);
     return (
@@ -84,5 +83,4 @@ const NavBar = () => {
         </nav>
     );
 };
-
 export default NavBar;
