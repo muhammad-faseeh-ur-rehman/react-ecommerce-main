@@ -16,5 +16,4 @@ const Popular = () => {
     </section>
   )
 }
-
 export default Popular
