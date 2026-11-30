@@ -20,5 +20,4 @@ const NewsLetter = () => {
     </section>
   )
 }
-
 export default NewsLetter
