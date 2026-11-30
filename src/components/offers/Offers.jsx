@@ -15,5 +15,4 @@ const Offers = () => {
     </section>
   )
 }
-
 export default Offers
