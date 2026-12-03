@@ -4,7 +4,6 @@ import Popular from '../components/popular/Popular'
 import Offers from '../components/offers/Offers'
 import NewCollection from '../newcollection/NewCollection'
 import NewsLetter from '../components/newsletter/NewsLetter'
-
 const Shop = () => {
   return (
     <div>
