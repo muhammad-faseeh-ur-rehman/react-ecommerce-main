@@ -31,5 +31,4 @@ const ShopCategory = (props) => {
         </section>
     )
 }
-
 export default ShopCategory
